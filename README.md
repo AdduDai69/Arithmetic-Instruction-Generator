@@ -166,4 +166,8 @@ Arithmetic-Instruction-Generator/
 
 ## Author
 
-Developed as a Compiler Design project to demonstrate instruction generation using different instruction formats.
+Aradhya Thapa
+
+B.E. Computer Science Engineering (Artificial Intelligence)
+
+Chandigarh University
